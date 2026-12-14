@@ -1,7 +1,6 @@
-
 <p align="center">
   <img
-    src="./venome-eyes-banner.png"
+    src="./venome-eyes-banner.jpg"
     width="100%"
     alt="VENOME Eyes Banner"
   />
