@@ -42,10 +42,6 @@
   <img src="https://trophy.ryglcloud.net/?username=venome814&theme=radical&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="VENOME's GitHub Trophies" />
 </p>
 
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=venome814&theme=radical&radius=10" alt="venome814's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 <h3 align="center">Programming Languages</h3>
